@@ -10,6 +10,8 @@ const homeRoute = require("./routes/home");
 const usersRoutes = require("./routes/users");
 const pathDir = require("./utils/path");
 
+const errorFilePath = path.join(pathDir, "views", "error.html");
+
 const app = express();
 
 //* Setting up the template engine rules --> ejs
@@ -34,7 +36,7 @@ app.use("/users", usersRoutes); // a filtered route starts with /users/
 
 // TODO 4.Applying the 404 error middleware (always at the end for no matching)
 app.use((_, res) => {
-  res.status(404).sendFile(path.join(pathDir, "views", "error.html"));
+  res.status(404).sendFile(errorFilePath);
 });
 
 app.listen(3000, () => {
