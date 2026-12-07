@@ -1,0 +1,16 @@
+<%- include("partials/head") %> <%- include("partials/navbar") %>
+
+<main class="container">
+  <% if(names.length ===0) { %>
+<p class="empty">No users yet.</p>
+<% }else{ %>
+  <h1>Users</h1>
+
+  <ul class="user-list">
+    <% names.map(name=> { %>
+      <li><%= name%></li>
+   <%  }) %>
+  </ul>
+  <% } %>
+</main>
+<%- include("partials/close") %>
