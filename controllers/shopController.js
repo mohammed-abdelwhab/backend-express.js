@@ -3,7 +3,7 @@ const Product = require("../models/productModel");
 exports.getHome = (req, res) => {
   res.render("shop/start-page", {
     url: req.originalUrl,
-    pageTitle: "Add User",
+    pageTitle: "Shop",
   });
 };
 exports.getProducts = async (req, res) => {

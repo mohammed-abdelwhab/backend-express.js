@@ -12,7 +12,7 @@ exports.getAddProduct = (req, res) => {
 exports.getAdminProducts = async (req, res) => {
   const products = await Product.fetchAll();
   res.render("admin/products", {
-    pageTitle: "products",
+    pageTitle: "Admin products",
     products,
     url: req.originalUrl,
   });
