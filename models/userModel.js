@@ -5,20 +5,19 @@ const rootDir = require("../utils/path");
 
 const filePath = path.join(rootDir, "data", "users.json");
 
-//* for reading and writing data from a file we'll use the async approach from the "fs/promises" module :
-//     In Event loop, microtasks (promises) are executed first so this
+//* for reading and writing data from a file we'll use the async approach from the "fs/promises" module to avoid callback hell  :
+//     Async/Await avoid nested callbacks  so this
 //         approach is easier than max's solution of passing another cb
 // -> syntax: await fs.readFile("path", "encoding-code");
 // -> syntax: await fs.writeFile("path", data_in_JSON , "encoding-code");
 
 class User {
-  #name;
-  #age;
   constructor(name, age) {
-    this.#name = name;
-    this.#age = age;
+    this.name = name;
+    this.age = age;
   }
 
+  //This function is called on the class User directly--> User.fetchAll()
   static async fetchAll() {
     try {
       const data = await fs.readFile(filePath, "utf8");
@@ -31,13 +30,10 @@ class User {
   }
 
   //TODO: to add new data we do in order --> fetch all in a local variable --> push the new one to the exising --> write the new data in the file
-  async addUser(userObj) {
-    // 1. get the data:
-    const currData = await this.fetchAll();
-    // 2. push the new data
-    currData.push(userObj);
-    // 3. writing to the file system:
-    await fs.writeFile(filePath, JSON.stringify(currData, _, 2), "utf8");
+  async add() {
+    const users = await User.fetchAll();
+    users.push(this); // this = the object created instance --> const user1 = new User("ahmed",12) --> {name:"ahmed", age:12}
+    await fs.writeFile(filePath, JSON.stringify(users, null, 2), "utf8");
   }
 }
 
