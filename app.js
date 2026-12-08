@@ -6,9 +6,8 @@ const path = require("path");
 const bodyParser = require("body-parser");
 
 //* My exports :
-const homeRoute = require("./routes/home");
-const usersRoutes = require("./routes/users");
-const pathDir = require("./utils/path");
+const shopRoutes = require("./routes/shop");
+const adminRoutes = require("./routes/admin");
 const errorController = require("./controllers/errorController");
 
 const app = express();
@@ -30,8 +29,8 @@ app.use(express.static(path.join(__dirname, "public")));
 app.use(bodyParser.urlencoded({ extended: false }));
 
 // TODO 3.Applying the middleware routes
-app.use(homeRoute);
-app.use("/users", usersRoutes); // a filtered route starts with /users/
+app.use(shopRoutes);
+app.use("/admin", adminRoutes); // a filtered route starts with /admin
 
 // TODO 4.Applying the 404 error middleware (always at the end for no matching)
 app.use(errorController.getErrorView);

@@ -1,0 +1,16 @@
+const express = require("express");
+
+const router = express.Router();
+
+const adminController = require("../controllers/adminController");
+
+//! NOTE:
+//  The routes are filtered in the .use() middleware in the app file so i don't need to explicitly write the full route name
+
+router.get("/products", adminController.getAdminProducts);
+
+router.get("/add-product", adminController.getAddProduct);
+
+router.post("/add-product", adminController.postAddProduct);
+
+module.exports = router;

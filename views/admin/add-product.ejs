@@ -1,0 +1,27 @@
+<%- include("../partials/head") %> <%- include("../partials/navbar") %>
+
+<main class="container">
+  <h1>Add a User</h1>
+  <form action="/admin/add-product" method="POST" class="card">
+    <label for="productName">Product Name</label>
+    <input
+      type="text"
+      id="productName"
+      name="productName"
+      placeholder="Enter name"
+      required
+    />
+    <label for="price">Price</label>
+    <input
+      type="text"
+      id="price"
+      name="price"
+      placeholder="Enter price"
+      required
+    />
+
+    <button type="submit">Submit</button>
+  </form>
+</main>
+
+<%- include("../partials/close") %>

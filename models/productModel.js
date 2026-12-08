@@ -3,7 +3,7 @@ const path = require("path");
 
 const rootDir = require("../utils/path");
 
-const filePath = path.join(rootDir, "data", "users.json");
+const filePath = path.join(rootDir, "data", "products.json");
 
 //* for reading and writing data from a file we'll use the async approach from the "fs/promises" module to avoid callback hell  :
 //     Async/Await avoid nested callbacks  so this
@@ -11,10 +11,10 @@ const filePath = path.join(rootDir, "data", "users.json");
 // -> syntax: await fs.readFile("path", "encoding-code");
 // -> syntax: await fs.writeFile("path", data_in_JSON , "encoding-code");
 
-class User {
-  constructor(name, age) {
+class Product {
+  constructor(name, price) {
     this.name = name;
-    this.age = age;
+    this.price = price;
   }
 
   //This function is called on the class User directly--> User.fetchAll()
@@ -31,10 +31,10 @@ class User {
 
   //TODO: to add new data we do in order --> fetch all in a local variable --> push the new one to the exising --> write the new data in the file
   async add() {
-    const users = await User.fetchAll();
-    users.push(this); // this = the object created instance --> const user1 = new User("ahmed",12) --> {name:"ahmed", age:12}
-    await fs.writeFile(filePath, JSON.stringify(users, null, 2), "utf8");
+    const products = await Product.fetchAll();
+    products.push(this); // this = the object created instance --> const user1 = new User("ahmed",12) --> {name:"ahmed", age:12}
+    await fs.writeFile(filePath, JSON.stringify(products, null, 2), "utf8");
   }
 }
 
-module.exports = User;
+module.exports = Product;

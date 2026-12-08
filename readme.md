@@ -28,6 +28,33 @@
 1- The most part i struggeled with was in the model specially with reading and writing json data into a file, in the course max used a callback approach wich i couldn't understand so i searched and found a more clean approach using "fs/promises" module and using async awiat with try catch blocks which i found very straight forward.
 2- for more complex apps or larger data files, instead of reading the whole data in memory like i did, we can use streams approach as it's more memory efficient.
 
+## 4. project refactor to be an online store
+
+project sturcture to be an online store:
+
+/views folder-->
+/admin folder-->
+add-product.ejs
+edit-product.ejs
+products.ejs --> like the product-list in the shop (user view) but also admins need to see all the products list
+/shop folder-->
+start-page.ejx --> هتبقا شبه الليست اللي تحت بس فيها منتجات مش كلهم
+product-list.ejs
+product-details.ejs
+cart.ejs
+checkout.ejs
+
+<---- for navigation, for now we'll see all the views (admin & user) together in one nav bar :------->
+// 1. User views:
+`<a href = "/"> shop </a>` ------> home page(start-page.ejs)
+`<a href = "/products"> products </a>` (product-list.ejs)
+`<a href = "/cart"> cart </a>` (cart.ejs)
+`<a href = "/checkout"> checkout </a>` (checkout.ejs)
+
+// 2. Admin views:
+`<a href = "/admin/add-product"> Add product </a>` -(add-product.ejs)-> admin nav will be private later on the course (auth, authorization)
+`<a href = "/admin/products"> Admin products </a>` --(products.ejs)--> this is for seing the products and editing them in (admin)
+
 ---
 
 ## The packages installed:
