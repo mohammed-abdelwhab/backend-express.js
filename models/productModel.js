@@ -1,5 +1,6 @@
 const fs = require("fs/promises");
 const path = require("path");
+const { randomUUID } = require("crypto"); // for generating uuid custom id
 
 const rootDir = require("../utils/path");
 
@@ -13,7 +14,7 @@ const filePath = path.join(rootDir, "data", "products.json");
 
 class Product {
   constructor(title, price, description, imageUrl) {
-    this.id = Date.now().toString(); // this id helps in editing and deleting a certain product
+    this.id = randomUUID();
     this.title = title;
     this.price = price;
     this.description = description;

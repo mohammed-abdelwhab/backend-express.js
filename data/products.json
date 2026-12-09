@@ -1,16 +1,16 @@
 [
   {
-    "id": "1796810651936",
-    "title": "ipad",
-    "price": "500",
-    "description": "nice product ",
+    "id": "238ea92a-c33b-4b91-bbe2-b11394b71a2c",
+    "title": "Ipad",
+    "price": "150.85",
+    "description": "first fancy product added to our store\r\n",
     "imageUrl": "https://tradelinestores.com/cdn/shop/files/13-inch-ipad-air-wifi-128gb-blue-m4-front-and-back-view.jpg?v=1788953106"
   },
   {
-    "id": "1796813326401",
-    "title": "Pen",
-    "price": "15.5",
-    "description": "A blue pen with smooth writing experience ",
-    "imageUrl": "data:image/jpeg;base64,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"
+    "id": "11885e60-e866-41b8-8e22-a3150a261f9c",
+    "title": "Laptop",
+    "price": "1200",
+    "description": "a fancy laptop for every day tasks ",
+    "imageUrl": "https://png.pngtree.com/png-vector/20250522/ourmid/pngtree-modern-laptop-computer-with-screen-open-technology-digital-device-png-image_16345445.png"
   }
 ]
