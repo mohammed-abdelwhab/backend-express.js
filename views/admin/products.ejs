@@ -1,0 +1,22 @@
+<%- include("../partials/head") %> <%- include("../partials/navbar") %>
+
+<h2>Admin's products list</h2>
+<main class="container">
+  <% if(products.length ===0) { %>
+<p class="empty">No products yet.</p>
+<% }else{ %>
+  <h1>products</h1>
+
+  <ul class="product-list">
+    <% products.map(product=> { %>
+      <li>
+        <span><%= product.name%></span>
+        <span>price: <%= product.price%> $</span>
+      
+      </li>
+   <%  }) %>
+  </ul>
+  <% } %>
+</main>
+
+<%- include("../partials/close") %>

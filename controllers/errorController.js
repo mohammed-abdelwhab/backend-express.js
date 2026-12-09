@@ -1,8 +1,7 @@
 const path = require("path");
 
-const pathDir = require("../utils/path");
-const errorFilePath = path.join(pathDir, "views", "error.html");
-
-exports.getErrorView = (_, res) => {
-  res.status(404).sendFile(errorFilePath);
+exports.getErrorView = (req, res) => {
+  res
+    .status(404)
+    .render("404", { pageTitle: "Page Not Found", url: req.originalUrl });
 };

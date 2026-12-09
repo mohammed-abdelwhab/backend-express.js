@@ -76,14 +76,14 @@ button:hover {
   background: #1d4ed8;
 }
 
-.user-list {
+.product-list {
   list-style: none;
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
-.user-list li {
+.product-list li {
   display: flex;
   align-items: center;
   justify-content: space-between;
