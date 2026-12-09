@@ -5,7 +5,7 @@ const Product = require("../models/productModel");
 exports.getAddProduct = (req, res) => {
   // .render() to render a template engine view
   res.render("admin/add-product", {
-    url: req.originalUrl,
+    path: req.originalUrl,
     pageTitle: "Add Product",
   });
 };
@@ -14,13 +14,15 @@ exports.getAdminProducts = async (req, res) => {
   res.render("admin/products", {
     pageTitle: "Admin products",
     products,
-    url: req.originalUrl,
+    path: req.originalUrl,
   });
 };
 
 exports.postAddProduct = async (req, res) => {
-  const { productName, price } = req.body;
-  const product = new Product(productName.trim(), price);
+  const { title, price, description, imageUrl } = req.body;
+
+  const product = new Product(title.trim(), price, description, imageUrl);
+
   await product.add();
 
   res.redirect("/admin/products");

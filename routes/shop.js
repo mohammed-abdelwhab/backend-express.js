@@ -7,6 +7,6 @@ const router = express.Router();
 router.get("/", shopController.getHome);
 router.get("/cart", shopController.getCart);
 router.get("/products", shopController.getProducts);
-router.get("/checkout", shopController.getCheckout);
+router.get("/orders", shopController.getOrders);
 
 module.exports = router;

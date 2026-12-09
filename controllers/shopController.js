@@ -1,8 +1,10 @@
 const Product = require("../models/productModel");
 
-exports.getHome = (req, res) => {
+exports.getHome = async (req, res) => {
+  const products = await Product.fetchAll();
   res.render("shop/start-page", {
-    url: req.originalUrl,
+    path: req.originalUrl,
+    products,
     pageTitle: "Shop",
   });
 };
@@ -11,18 +13,18 @@ exports.getProducts = async (req, res) => {
   res.render("shop/products-list", {
     pageTitle: "products",
     products,
-    url: req.originalUrl,
+    path: req.originalUrl,
   });
 };
 exports.getCart = (req, res) => {
   res.render("shop/cart", {
-    url: req.originalUrl,
+    path: req.originalUrl,
     pageTitle: "Cart",
   });
 };
-exports.getCheckout = (req, res) => {
-  res.render("shop/checkout", {
-    url: req.originalUrl,
-    pageTitle: "Checkout",
+exports.getOrders = (req, res) => {
+  res.render("shop/orders", {
+    path: req.originalUrl,
+    pageTitle: "Orders",
   });
 };

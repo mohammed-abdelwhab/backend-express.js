@@ -1,0 +1,30 @@
+<% const current = (typeof path === "undefined" ? "" : path).split("?")[0]; %>
+<% const active = (p) => (current === p ? "active" : ""); %>
+<header class="main-header">
+  <div class="main-header__inner">
+    <a class="main-header__brand" href="/">Shop</a>
+
+    <input
+      type="checkbox"
+      id="nav-toggle"
+      class="main-header__toggle"
+      aria-label="Open menu"
+    />
+    <label for="nav-toggle" class="main-header__burger" aria-hidden="true">
+      <span></span>
+    </label>
+
+    <nav class="main-header__nav" aria-label="Main">
+      <ul class="main-header__list">
+        <li><a class="<%= active('/') %>" href="/">Home</a></li>
+        <li><a class="<%= active('/products') %>" href="/products">Products</a></li>
+        <li><a class="<%= active('/cart') %>" href="/cart">Cart</a></li>
+        <li><a class="<%= active('/orders') %>" href="/orders">Orders</a></li>
+      </ul>
+      <ul class="main-header__list main-header__list--admin">
+        <li><a class="<%= active('/admin/add-product') %>" href="/admin/add-product">Add product</a></li>
+        <li><a class="<%= active('/admin/products') %>" href="/admin/products">Manage products</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
