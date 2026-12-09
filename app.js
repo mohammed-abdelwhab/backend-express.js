@@ -9,6 +9,7 @@ const bodyParser = require("body-parser");
 const homeRoute = require("./routes/home");
 const usersRoutes = require("./routes/users");
 const pathDir = require("./utils/path");
+const errorController = require("./controllers/errorController");
 
 const app = express();
 
@@ -33,9 +34,7 @@ app.use(homeRoute);
 app.use("/users", usersRoutes); // a filtered route starts with /users/
 
 // TODO 4.Applying the 404 error middleware (always at the end for no matching)
-app.use((_, res) => {
-  res.status(404).sendFile(path.join(pathDir, "views", "error.html"));
-});
+app.use(errorController.getErrorView);
 
 app.listen(3000, () => {
   console.log("working on http://localhost:3000/");

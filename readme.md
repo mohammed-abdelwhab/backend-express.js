@@ -14,6 +14,7 @@
 
 ## 2. Working with dynamic content && Adding template engines
 
+-------------- Section summary --------------
 1- starting the engine usign ejs: "key", "value"
 `app.set("view engine", "ejs");` --> 'ejs': the engine we'll use
 `app.set("views", "views");` --> "views" (2nd one): the folder where our wanted views to render set at
@@ -24,6 +25,8 @@
 ## 3. MVC pattern (Models, Views, Controllers)
 
 -------------- Section summary --------------
+1- The most part i struggeled with was in the model specially with reading and writing json data into a file, in the course max used a callback approach wich i couldn't understand so i searched and found a more clean approach using "fs/promises" module and using async awiat with try catch blocks which i found very straight forward.
+2- for more complex apps or larger data files, instead of reading the whole data in memory like i did, we can use streams approach as it's more memory efficient.
 
 ---
 
