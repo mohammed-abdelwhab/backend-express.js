@@ -1,5 +1,39 @@
-<%- include("../partials/head") %> <%- include("../partials/navbar") %>
+<%- include('../partials/head.ejs') %>
+    <link rel="stylesheet" href="/css/product-details.css">
+</head>
 
-<h4>Product details view</h4>
+<body>
+    <%- include('../partials/navigation.ejs') %>
 
-<%- include("../partials/close") %>
+    <main>
+        <a class="back-link" href="/products">Back to products</a>
+
+        <article class="product-detail">
+            <div class="product-detail__image">
+                <!-- TODO: src = product image URL, alt = product title -->
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='480'%3E%3Crect width='100%25' height='100%25' fill='%23e9eeee'/%3E%3C/svg%3E"
+                    alt="Sample product">
+            </div>
+
+            <div class="product-detail__info">
+                <!-- TODO: title -->
+                <h1 class="product-detail__title">Sample product</h1>
+                <!-- TODO: price -->
+                <p class="product-detail__price">$19.99</p>
+                <!-- TODO: description -->
+                <p class="product-detail__description">
+                    A short description of the product goes here. It can run for a few lines, so you can check how
+                    longer text wraps on a phone and on a desktop screen.
+                </p>
+
+                <div class="product-detail__actions">
+                    <!-- TODO: value = product id (the server reads it from req.body.productId) -->
+                    <form action="/cart" method="POST">
+                        <input type="hidden" name="productId" value="123">
+                        <button class="btn" type="submit">Add to cart</button>
+                    </form>
+                </div>
+            </div>
+        </article>
+    </main>
+<%- include('../partials/end.ejs') %>

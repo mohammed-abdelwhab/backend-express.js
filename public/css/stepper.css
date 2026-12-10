@@ -1,0 +1,66 @@
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.qty-stepper__btn,
+.qty-delete__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  font: inherit;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+/* The stepper clips its children, so keep the focus ring inside */
+.qty-stepper__btn:focus-visible {
+  outline-offset: -3px;
+}
+
+.qty-stepper__btn:hover:not(:disabled) {
+  background: var(--bg);
+}
+
+.qty-stepper__btn:disabled {
+  color: #a3afb1;
+  cursor: not-allowed;
+}
+
+.qty-stepper__value {
+  min-width: 2.25rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.qty-delete {
+  margin: 0;
+}
+
+.qty-delete__btn {
+  color: var(--danger);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.qty-delete__btn:hover {
+  color: #fff;
+  background: var(--danger);
+  border-color: var(--danger);
+}
