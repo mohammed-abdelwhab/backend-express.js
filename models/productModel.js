@@ -40,13 +40,13 @@ class Product {
   }
 
   static async getProduct(id) {
-    // --- fetch all, then find the product ---//
+    //TODO --- fetch all, then find the product ---//
     const products = await Product.fetchAll();
     return products.find((prod) => prod.id === id);
   }
 
-  //TODO: to add new data we do in order --> fetch all in a local variable --> push the new one to the exising --> write the new data in the file
   async add() {
+    //TODO --- fetch all, push, write in file --- /
     const products = await Product.fetchAll();
     products.push(this); // this = the object created instance --> const product1 = new Product("pen",12,"hi quality","pen.img.com")
 
@@ -54,9 +54,18 @@ class Product {
   }
 
   static async deleteProduct(id) {
-    // --- fetch all, then delelete by filter, and update the data file ---//
+    //TODO --- fetch all, filter, update the file ---//
     const products = await Product.fetchAll();
-    const updatedProducts = products.filter((prod) => prod.id !== id);
+    const filteredProducts = products.filter((prod) => prod.id !== id);
+    await writeData(filteredProducts);
+  }
+
+  static async updateProduct(id, newObj) {
+    //TODO -- fetch all, find the required product obj, override with new data, update the file ---//
+    const products = await Product.fetchAll();
+    const updatedProducts = products.map((curr) =>
+      curr.id === id ? newObj : curr,
+    );
     await writeData(updatedProducts);
   }
 }

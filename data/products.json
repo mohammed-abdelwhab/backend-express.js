@@ -16,8 +16,15 @@
   {
     "id": "47b5e6b4-fd37-4505-9321-3afa51d801c2",
     "title": "mackbook air",
-    "price": "15000",
-    "description": " M5 chip (10-core CPU, 8-core or 10-core GPU, 16-core Neural Engine) with Apple Intelligence support.\r\n\r\nUp to 18 hours of battery life, Wi-Fi 7 and Bluetooth 6 via the Apple N1 chip, MagSafe 3, two Thunderbolt 4 ports (supporting up to two external displays with the lid open), a headphone jack, and a 12MP Center Stage camera.",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLg3VAsxDjprzCsQSZOoMP9mVyWbj9g51iqeFadwBuFA&s=10"
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLg3VAsxDjprzCsQSZOoMP9mVyWbj9g51iqeFadwBuFA&s=10",
+    "price": "1349.56",
+    "description": "testing updating product logic "
+  },
+  {
+    "id": "4b6ecbda-9632-4046-8930-39ae5d7aa527",
+    "title": "test product",
+    "price": "20",
+    "description": "test",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoHbB2WrGGuzcXmVQjKaSTLRH7bReqMChuKW2Ips1Qnw&s"
   }
 ]

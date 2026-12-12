@@ -11,26 +11,28 @@
         <h1 class="page-title">Edit product</h1>
 
         <form class="product-form" action="/admin/edit-product" method="POST">
-            <!-- TODO: value = product id. Tells the server WHICH product to update -->
-            <input type="hidden" name="productId" value="123">
+            <!-- TODO: value = product id. Tells the server WHICH product to update  -->
+            <input type="hidden" name="id" value="<%= product.id%>">
 
             <!-- TODO: every value="" below = the current product data -->
             <div class="form-control">
                 <label for="title">Title</label>
-                <input type="text" name="title" id="title" value="Sample product" required>
+                <input type="text" name="title" id="title" value="<%= product.title %>" required>
             </div>
             <div class="form-control">
                 <label for="imageUrl">Image URL</label>
-                <input type="text" name="imageUrl" id="imageUrl" value="https://example.com/image.jpg">
+                <input type="text" name="imageUrl" id="imageUrl" value="<%= product.imageUrl%>">
             </div>
             <div class="form-control">
                 <label for="price">Price</label>
-                <input type="number" name="price" id="price" step="0.01" min="0" value="19.99" required>
+                <input type="number" name="price" id="price" step="0.01" min="0" value="<%= product.price%>" required>
             </div>
             <div class="form-control">
                 <label for="description">Description</label>
                 <!-- A textarea has no value attribute: the text goes BETWEEN the tags, with no extra spaces -->
-                <textarea name="description" id="description" rows="5">A short description of the product.</textarea>
+                <textarea name="description" id="description" rows="5">
+                    <%= product.description%>
+                </textarea>
             </div>
 
             <div class="form-actions">
