@@ -27,3 +27,9 @@ exports.postAddProduct = async (req, res) => {
 
   res.redirect("/admin/products");
 };
+
+exports.postDeleteProduct = async (req, res) => {
+  const id = req.body.productId;
+  await Product.deleteProduct(id);
+  res.redirect("/admin/products");
+};

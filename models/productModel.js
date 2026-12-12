@@ -6,6 +6,13 @@ const rootDir = require("../utils/path");
 
 const filePath = path.join(rootDir, "data", "products.json");
 
+// A helper function to write the data in a json file
+async function writeData(data) {
+  //* Validation: check if /data folder doesn't exist --> create it first before writing data:
+  await fs.mkdir(path.dirname(filePath), { recursive: true });
+  await fs.writeFile(filePath, JSON.stringify(data, null, 2), "utf8");
+}
+
 //* for reading and writing data from a file we'll use the async approach from the "fs/promises" module to avoid callback hell  :
 //     Async/Await avoid nested callbacks  so this
 //         approach is easier than max's solution of passing another cb
@@ -32,14 +39,25 @@ class Product {
     }
   }
 
+  static async getProduct(id) {
+    // --- fetch all, then find the product ---//
+    const products = await Product.fetchAll();
+    return products.find((prod) => prod.id === id);
+  }
+
   //TODO: to add new data we do in order --> fetch all in a local variable --> push the new one to the exising --> write the new data in the file
   async add() {
     const products = await Product.fetchAll();
     products.push(this); // this = the object created instance --> const product1 = new Product("pen",12,"hi quality","pen.img.com")
 
-    //* Validation: check if /data folder doesn't exist --> create it first before writing data:
-    await fs.mkdir(path.dirname(filePath), { recursive: true });
-    await fs.writeFile(filePath, JSON.stringify(products, null, 2), "utf8");
+    await writeData(products);
+  }
+
+  static async deleteProduct(id) {
+    // --- fetch all, then delelete by filter, and update the data file ---//
+    const products = await Product.fetchAll();
+    const updatedProducts = products.filter((prod) => prod.id !== id);
+    await writeData(updatedProducts);
   }
 }
 

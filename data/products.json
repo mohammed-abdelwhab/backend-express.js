@@ -1,16 +1,23 @@
 [
   {
-    "id": "238ea92a-c33b-4b91-bbe2-b11394b71a2c",
-    "title": "Ipad",
-    "price": "150.85",
-    "description": "first fancy product added to our store\r\n",
-    "imageUrl": "https://tradelinestores.com/cdn/shop/files/13-inch-ipad-air-wifi-128gb-blue-m4-front-and-back-view.jpg?v=1788953106"
+    "id": "79388505-ad42-4e3f-b234-7f1862636744",
+    "title": "iphone 17 pro-max",
+    "price": "1200",
+    "description": " 6.9-inch Super Retina XDR OLED display with 120Hz ProMotion, Always-On display, Dynamic Island, and up to 3,000 nits peak outdoor brightness.",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpawSkdWmi6Ny-wE4svbnRp_9M4dsS2Geera2GAiK-Rw&s=10"
   },
   {
-    "id": "11885e60-e866-41b8-8e22-a3150a261f9c",
-    "title": "Laptop",
-    "price": "1200",
-    "description": "a fancy laptop for every day tasks ",
-    "imageUrl": "https://png.pngtree.com/png-vector/20250522/ourmid/pngtree-modern-laptop-computer-with-screen-open-technology-digital-device-png-image_16345445.png"
+    "id": "7dc9535b-46d3-4bf3-bb9a-fbd62325228f",
+    "title": "iphone 16 pro",
+    "price": "780.53",
+    "description": "6.3-inch flagship smartphone released in September 2024, powered by the A18 Pro chip with a titanium frame, 120Hz ProMotion display, and triple camera system with 5x optical zoom.",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmahfMXmoydmIIIHGTvNElJJnZqP3hLf3xNIgpMYGzNw&s=10"
+  },
+  {
+    "id": "47b5e6b4-fd37-4505-9321-3afa51d801c2",
+    "title": "mackbook air",
+    "price": "15000",
+    "description": " M5 chip (10-core CPU, 8-core or 10-core GPU, 16-core Neural Engine) with Apple Intelligence support.\r\n\r\nUp to 18 hours of battery life, Wi-Fi 7 and Bluetooth 6 via the Apple N1 chip, MagSafe 3, two Thunderbolt 4 ports (supporting up to two external displays with the lid open), a headphone jack, and a 12MP Center Stage camera.",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLg3VAsxDjprzCsQSZOoMP9mVyWbj9g51iqeFadwBuFA&s=10"
   }
 ]
