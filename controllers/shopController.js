@@ -19,8 +19,8 @@ exports.getProducts = async (req, res) => {
 exports.getProductDetails = async (req, res, next) => {
   const id = req.params.productId;
   const product = await Product.getProduct(id);
-  //* --- a guard clause, if no product call next() so the 404 middleware handles this error -------*//
-  if (!product) next();
+
+  if (!product) return next();
 
   res.render("shop/product-details", {
     product,

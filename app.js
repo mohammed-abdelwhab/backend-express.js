@@ -35,6 +35,14 @@ app.use("/admin", adminRoutes); // a filtered route starts with /admin
 // TODO 4.Applying the 404 error middleware (always at the end for no matching)
 app.use(errorController.getErrorView);
 
+// TODO 5.Applying an error middleware for any read/write async data error
+app.use((err, req, res, next) => {
+  console.error(err);
+  if (res.headersSent) return next(err);
+  res.status(500).send("Something went wrong!");
+});
+
+// TODO 6. running the server
 app.listen(3000, () => {
   console.log("working on http://localhost:3000/");
 });

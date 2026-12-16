@@ -1,10 +1,10 @@
 [
   {
-    "id": "79388505-ad42-4e3f-b234-7f1862636744",
     "title": "iphone 17 pro-max",
-    "price": "1200",
-    "description": " 6.9-inch Super Retina XDR OLED display with 120Hz ProMotion, Always-On display, Dynamic Island, and up to 3,000 nits peak outdoor brightness.",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpawSkdWmi6Ny-wE4svbnRp_9M4dsS2Geera2GAiK-Rw&s=10"
+    "price": 1188.84,
+    "description": "6.9-inch Super Retina XDR OLED display with 120Hz ProMotion, Always-On display, Dynamic Island, and up to 3,000 nits peak outdoor brightness.",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpawSkdWmi6Ny-wE4svbnRp_9M4dsS2Geera2GAiK-Rw&s=10",
+    "id": "79388505-ad42-4e3f-b234-7f1862636744"
   },
   {
     "id": "7dc9535b-46d3-4bf3-bb9a-fbd62325228f",
@@ -21,10 +21,16 @@
     "description": "testing updating product logic "
   },
   {
-    "id": "4b6ecbda-9632-4046-8930-39ae5d7aa527",
     "title": "test product",
-    "price": "20",
-    "description": "test",
+    "price": 20.41,
+    "description": "second test for updating with validation on data",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoHbB2WrGGuzcXmVQjKaSTLRH7bReqMChuKW2Ips1Qnw&s"
+  },
+  {
+    "id": "e588196e-820f-48c6-a7c7-fc87b94d1295",
+    "title": "hp zbook",
+    "price": 3200,
+    "description": "good product",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUpPIvCu5EoJVs2s9ouCLReR6zYW4wjo1lvTmQlw-RCw&s=10"
   }
 ]

@@ -48,8 +48,8 @@ class Product {
   async add() {
     //TODO --- fetch all, push, write in file --- /
     const products = await Product.fetchAll();
-    products.push(this); // this = the object created instance --> const product1 = new Product("pen",12,"hi quality","pen.img.com")
-
+    // this = the object created instance --> const product1 = new Product("pen",12,"hi quality","pen.img.com")
+    products.push(this);
     await writeData(products);
   }
 
@@ -64,7 +64,7 @@ class Product {
     //TODO -- fetch all, find the required product obj, override with new data, update the file ---//
     const products = await Product.fetchAll();
     const updatedProducts = products.map((curr) =>
-      curr.id === id ? newObj : curr,
+      curr.id === id ? { ...newObj, id } : curr,
     );
     await writeData(updatedProducts);
   }
