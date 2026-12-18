@@ -84,7 +84,8 @@ exports.postUpdateProduct = async (req, res, next) => {
 
     if (!data) return res.status(422).send("Invalid input");
 
-    await Product.updateProduct(id, data);
+    const isUpdated = await Product.updateProduct(id, data);
+    if (!isUpdated) return next();
     res.redirect("/admin/products");
   } catch (err) {
     next(err);

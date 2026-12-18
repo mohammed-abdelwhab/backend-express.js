@@ -61,12 +61,14 @@ class Product {
   }
 
   static async updateProduct(id, newObj) {
-    //TODO -- fetch all, find the required product obj, override with new data, update the file ---//
+    //TODO -- fetch all, find the required product obj's index, override with new data, update the file ---//
     const products = await Product.fetchAll();
-    const updatedProducts = products.map((curr) =>
-      curr.id === id ? { ...newObj, id } : curr,
-    );
-    await writeData(updatedProducts);
+    const prodIndex = products.findIndex((curr) => curr.id === id);
+
+    if (prodIndex === -1) return false; // not found, so no update
+    products[prodIndex] = { ...newObj, id };
+    await writeData(products);
+    return true;
   }
 }
 

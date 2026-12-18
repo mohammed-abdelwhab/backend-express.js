@@ -1,36 +1,30 @@
 [
   {
-    "title": "iphone 17 pro-max",
-    "price": 1188.84,
-    "description": "6.9-inch Super Retina XDR OLED display with 120Hz ProMotion, Always-On display, Dynamic Island, and up to 3,000 nits peak outdoor brightness.",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpawSkdWmi6Ny-wE4svbnRp_9M4dsS2Geera2GAiK-Rw&s=10",
-    "id": "79388505-ad42-4e3f-b234-7f1862636744"
+    "id": "e79103ac-2648-4c6c-8266-9c440c7c34aa",
+    "title": "ASUS TUF Gaming A16",
+    "price": 1163.68,
+    "description": "WHY To Choose ASUS TUF F16?\r\nBuilt for gamers, creators and power users who want high performance, better cooling and reliable durability.\r\n \r\nMaximum Cooling zero compromise\r\nDual Arc Flow Fans™ with 84 blades deliver powerful airflow with 5 heatpipes\r\nSelf-cleaning design & 0dB technology help keep things quieter.\r\n \r\nMore FPS with MUX Switch\r\nUp to 15% more performance for faster gaming and higher FPS.\r\niGPU Mode saves power for longer battery life.\r\n \r\nClear Sound. Clear Communication.\r\n2-Way AI Noise Cancellation reduces unwanted noise by up to 95%.\r\nEnjoy clearer gaming, calls, meetings, and streaming\r\n \r\nFast, responsive, and built to keep up.\r\nRGB keyboard with Aura Sync for customizable lighting effects.\r\nOverstroke technology gives you faster key response.",
+    "imageUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSIk81xtHibsioz-zbHp8JbPAj3ZYLuM-6mctpwmdqlnyJBCWLzZAP5UE7NBA5GriDYYinaK_DB9Ibs9R0YOb4ELcqyPMh1pFgO_6KJQdxYnbHqVMgldHOo&usqp=CAc"
   },
   {
-    "id": "7dc9535b-46d3-4bf3-bb9a-fbd62325228f",
-    "title": "iphone 16 pro",
-    "price": "780.53",
-    "description": "6.3-inch flagship smartphone released in September 2024, powered by the A18 Pro chip with a titanium frame, 120Hz ProMotion display, and triple camera system with 5x optical zoom.",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmahfMXmoydmIIIHGTvNElJJnZqP3hLf3xNIgpMYGzNw&s=10"
+    "id": "1e50582b-d130-4273-981f-b47beb30c4f8",
+    "title": "ASUS AP4600 Backpack",
+    "price": 29.54,
+    "description": "ASUS AP4600 Backpack fits 17 inch laptop, providing a comfortable and lightweight experience, perfect for all-day use.",
+    "imageUrl": "https://dlcdnwebimgs.asus.com/gain/35554b83-6b5b-450c-a225-26d906dbfe00/w185/fwebp"
   },
   {
-    "id": "47b5e6b4-fd37-4505-9321-3afa51d801c2",
-    "title": "mackbook air",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLg3VAsxDjprzCsQSZOoMP9mVyWbj9g51iqeFadwBuFA&s=10",
-    "price": "1349.56",
-    "description": "testing updating product logic "
+    "id": "82a3f564-9670-4dc5-be40-3d84692be6cc",
+    "title": "MacBook Air M5 Sealed (2026) 13.6 Inch RAM 16GB SSD 512GB",
+    "price": 1348.42,
+    "description": "MacBook Air M5: take your work and ideas with you\r\n\r\nMove from lectures and research to coding, presentations and everyday work with a compact laptop that fits around your day. This new, sealed MacBook Air M5 (2026) pairs a 10-core CPU with 16GB unified memory for working across documents, browser tabs and compatible development tools.\r\n\r\nThe 13.6-inch Liquid Retina display brings clear detail to text and images with a 2560 × 1664 native resolution. Wide P3 color and True Tone support make it a useful workspace for reviewing visuals as well as reading and writing. A 512GB SSD provides storage for your applications, coursework and projects.",
+    "imageUrl": "https://store.rebuytech.com/cdn/shop/files/macbook-air-m5-13-6-inch-illustration-03-8313637208264.png?v=1796245393&width=3840"
   },
   {
-    "title": "test product",
-    "price": 20.41,
-    "description": "second test for updating with validation on data",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoHbB2WrGGuzcXmVQjKaSTLRH7bReqMChuKW2Ips1Qnw&s"
-  },
-  {
-    "id": "e588196e-820f-48c6-a7c7-fc87b94d1295",
-    "title": "hp zbook",
-    "price": 3200,
-    "description": "good product",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUpPIvCu5EoJVs2s9ouCLReR6zYW4wjo1lvTmQlw-RCw&s=10"
+    "id": "47cd9625-7003-4da3-b247-724e64441510",
+    "title": "RGB Mechanical keyboard",
+    "price": 32.33,
+    "description": "Wired Gaming Keyboard K565E RUDRA Elite Edition, Full Rainbow key with high-precision machinery manufacture , Built-in Swappable Mechanical Keyboard and Dedicated Arrow Keys, for Use on PC, Laptop, Home, and Office - Blue Switch",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0TU0pi_65TPGeAW3j70AbMvpQ4guinsKHutpuANMVAg&s=10"
   }
 ]
