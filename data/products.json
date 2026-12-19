@@ -7,11 +7,11 @@
     "imageUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSIk81xtHibsioz-zbHp8JbPAj3ZYLuM-6mctpwmdqlnyJBCWLzZAP5UE7NBA5GriDYYinaK_DB9Ibs9R0YOb4ELcqyPMh1pFgO_6KJQdxYnbHqVMgldHOo&usqp=CAc"
   },
   {
-    "id": "1e50582b-d130-4273-981f-b47beb30c4f8",
     "title": "ASUS AP4600 Backpack",
-    "price": 29.54,
+    "price": 30,
     "description": "ASUS AP4600 Backpack fits 17 inch laptop, providing a comfortable and lightweight experience, perfect for all-day use.",
-    "imageUrl": "https://dlcdnwebimgs.asus.com/gain/35554b83-6b5b-450c-a225-26d906dbfe00/w185/fwebp"
+    "imageUrl": "https://dlcdnwebimgs.asus.com/gain/35554b83-6b5b-450c-a225-26d906dbfe00/w185/fwebp",
+    "id": "1e50582b-d130-4273-981f-b47beb30c4f8"
   },
   {
     "id": "82a3f564-9670-4dc5-be40-3d84692be6cc",
@@ -21,10 +21,17 @@
     "imageUrl": "https://store.rebuytech.com/cdn/shop/files/macbook-air-m5-13-6-inch-illustration-03-8313637208264.png?v=1796245393&width=3840"
   },
   {
-    "id": "47cd9625-7003-4da3-b247-724e64441510",
     "title": "RGB Mechanical keyboard",
-    "price": 32.33,
+    "price": 35,
     "description": "Wired Gaming Keyboard K565E RUDRA Elite Edition, Full Rainbow key with high-precision machinery manufacture , Built-in Swappable Mechanical Keyboard and Dedicated Arrow Keys, for Use on PC, Laptop, Home, and Office - Blue Switch",
-    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0TU0pi_65TPGeAW3j70AbMvpQ4guinsKHutpuANMVAg&s=10"
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0TU0pi_65TPGeAW3j70AbMvpQ4guinsKHutpuANMVAg&s=10",
+    "id": "47cd9625-7003-4da3-b247-724e64441510"
+  },
+  {
+    "id": "e89fd445-64e3-4f97-b93e-a49e84e6fc0f",
+    "title": "OWS Puds",
+    "price": 85,
+    "description": "new item",
+    "imageUrl": "https://assets-dubaiphone.dubaiphone.net/dp-prod/wp-content/uploads/2024/10/Powerology-OWS-Earbuds-with-Charging-Case.jpg"
   }
 ]

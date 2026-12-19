@@ -3,15 +3,9 @@ const path = require("path");
 const { randomUUID } = require("crypto"); // for generating uuid custom id
 
 const rootDir = require("../utils/path");
+const writeData = require("../utils/writeData");
 
 const filePath = path.join(rootDir, "data", "products.json");
-
-// A helper function to write the data in a json file
-async function writeData(data) {
-  //* Validation: check if /data folder doesn't exist --> create it first before writing data:
-  await fs.mkdir(path.dirname(filePath), { recursive: true });
-  await fs.writeFile(filePath, JSON.stringify(data, null, 2), "utf8");
-}
 
 //* for reading and writing data from a file we'll use the async approach from the "fs/promises" module to avoid callback hell  :
 //     Async/Await avoid nested callbacks  so this
@@ -50,14 +44,14 @@ class Product {
     const products = await Product.fetchAll();
     // this = the object created instance --> const product1 = new Product("pen",12,"hi quality","pen.img.com")
     products.push(this);
-    await writeData(products);
+    await writeData(products, filePath);
   }
 
   static async deleteProduct(id) {
     //TODO --- fetch all, filter, update the file ---//
     const products = await Product.fetchAll();
     const filteredProducts = products.filter((prod) => prod.id !== id);
-    await writeData(filteredProducts);
+    await writeData(filteredProducts, filePath);
   }
 
   static async updateProduct(id, newObj) {
@@ -67,7 +61,7 @@ class Product {
 
     if (prodIndex === -1) return false; // not found, so no update
     products[prodIndex] = { ...newObj, id };
-    await writeData(products);
+    await writeData(products, filePath);
     return true;
   }
 }
