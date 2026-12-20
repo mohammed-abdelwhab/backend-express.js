@@ -1,0 +1,7 @@
+node_modules/
+.env
+.DS_Store
+
+# runtime data (changes every time you use the app)
+data/cart.json
+data/orders.json
