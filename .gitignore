@@ -5,3 +5,4 @@ node_modules/
 # runtime data (changes every time you use the app)
 data/cart.json
 data/orders.json
+data/products.json
