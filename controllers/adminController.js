@@ -1,4 +1,5 @@
 const Product = require("../models/productModel");
+const Cart = require("../models/cartModel");
 
 // helper function for validating the req.body data:
 // --> read values, validate them, return the data object
@@ -72,6 +73,7 @@ exports.postDeleteProduct = async (req, res, next) => {
   try {
     const id = req.body.productId;
     await Product.deleteProduct(id);
+    await Cart.removeProduct(id);
     res.redirect("/admin/products");
   } catch (err) {
     next(err);

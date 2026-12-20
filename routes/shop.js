@@ -11,4 +11,7 @@ router.get("/products", shopController.getProducts);
 router.get("/products/:productId", shopController.getProductDetails);
 router.get("/orders", shopController.getOrders);
 
+router.post("/cart", shopController.postAddToCart);
+router.post("/cart/quantity", shopController.postModifyQuantity);
+router.post("/cart-delete-item", shopController.postRemoveFromCart);
 module.exports = router;

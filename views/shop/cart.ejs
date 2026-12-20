@@ -9,66 +9,51 @@
     <main>
         <h1 class="page-title">Your cart</h1>
 
-        <!-- STATE 1: the cart has items -->
+        <% if(cart.length >0) { %>
         <div class="cart">
             <ul class="cart__list">
-                <!-- TODO: repeat this <li> for every item in the cart -->
-                <li class="cart-item">
-                    <img class="cart-item__image"
-                        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Crect width='100%25' height='100%25' fill='%23e9eeee'/%3E%3C/svg%3E"
-                        alt="Sample product">
-                    <div class="cart-item__info">
-                        <h2 class="cart-item__title">Sample product</h2>
-                        <p class="cart-item__price">$19.99 each</p>
-                    </div>
-                    <!-- TODO: productId = item.product.id, qty = item.qty -->
-                    <div class="cart-item__stepper">
-                        <%- include('../partials/quantity-stepper', { productId: '123', qty: 2 }) %>
-                    </div>
-                    <p class="cart-item__total">$39.98</p>
-                </li>
-
-                <li class="cart-item">
-                    <img class="cart-item__image"
-                        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Crect width='100%25' height='100%25' fill='%23e9eeee'/%3E%3C/svg%3E"
-                        alt="Another product with a longer title to test wrapping">
-                    <div class="cart-item__info">
-                        <h2 class="cart-item__title">Another product with a longer title to test wrapping</h2>
-                        <p class="cart-item__price">$5.50 each</p>
-                    </div>
-                    <!-- TODO: productId = item.product.id, qty = item.qty -->
-                    <div class="cart-item__stepper">
-                        <%- include('../partials/quantity-stepper', { productId: '456', qty: 1 }) %>
-                    </div>
-                    <p class="cart-item__total">$5.50</p>
-                </li>
+                <% cart.forEach(item => { %>
+                        <li class="cart-item">
+                            <img class="cart-item__image"
+                                src="<%= item.imageUrl %>"
+                                alt="<%= item.title %>">
+                            <div class="cart-item__info">
+                                <h2 class="cart-item__title"><%= item.title %></h2>
+                                <p class="cart-item__price">$<%= Number(item.price).toFixed(2) %></p>
+                            </div>
+                            <div class="cart-item__stepper">
+                                <%- include('../partials/quantity-stepper', { productId: item.id, qty: item.quantity }) %>
+                            </div>
+                            <p class="cart-item__total">$<%= item.total.toFixed(2) %> </p>
+                        </li>
+                <% }) %>
             </ul>
-
+            
             <aside class="cart-summary">
                 <h2>Order summary</h2>
                 <dl class="cart-summary__rows">
                     <!-- TODO: total number of items (sum of quantities) -->
                     <div>
                         <dt>Items</dt>
-                        <dd>3</dd>
+                        <dd><%= cart.reduce((acc,curr)=> acc+curr.quantity ,0)%></dd>
                     </div>
-                    <!-- TODO: sum of price x qty for every item -->
+                    <!-- TODO: sum of total price for every item -->
                     <div class="cart-summary__total">
                         <dt>Total</dt>
-                        <dd>$45.48</dd>
+                        <dd>$<%= cart.reduce((acc,curr)=>acc+curr.total ,0).toFixed(2) %></dd>
                     </div>
                 </dl>
                 <!-- Disabled for now: placing orders comes in a later section -->
                 <button class="btn" type="button" disabled>Order now</button>
             </aside>
         </div>
-
-        <!-- STATE 2: the cart is empty. Show this INSTEAD of the .cart block above (uncomment to preview it)
-        <div class="empty-state">
-            <h1>Your cart is empty</h1>
-            <p>Add a product and it will show up here.</p>
-            <a class="btn" href="/products">Browse products</a>
-        </div>
-        -->
+        <%} else{%>
+            <div class="empty-state">
+                <h1>Your cart is empty</h1>
+                <p>Add a product and it will show up here.</p>
+                <a class="btn" href="/products">Browse products</a>
+            </div>
+        <%}%>
+        
     </main>
 <%- include('../partials/end.ejs') %>

@@ -16,12 +16,6 @@ const app = express();
 app.set("view engine", "ejs");
 app.set("views", "views");
 
-// A logger middleware to log the method and the url for each request while using the app: (just for testing)
-app.use((req, _, next) => {
-  console.log(req.method, req.url);
-  next();
-});
-
 // TODO 1. Serving static html files with there .css or .js files automatically:
 app.use(express.static(path.join(__dirname, "public")));
 
