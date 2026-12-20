@@ -27,8 +27,11 @@
                                     </p>
                                 </div>
                                 <div class="card__actions">
-                                    <a href="/admin/edit-product" class="btn">Edit</a>
+                                    <!--TODO: passing the id of the product to edit as param -->
+                                    <a href="/admin/edit-product/<%= product.id%>" class="btn">Edit</a>
+                                    <!--TODO: passing the id of the product to delete in the request body not as a param -->
                                     <form action="/admin/delete-product" method="POST">
+                                       <input type="hidden" name="productId" value="<%= product.id%>"/>
                                         <button class="btn" type="submit">Delete</button>
                                     </form>
 

@@ -1,5 +1,37 @@
-<%- include("../partials/head") %> <%- include("../partials/navbar") %>
+<%- include('../partials/head.ejs') %>
+    <link rel="stylesheet" href="/css/product-details.css">
+</head>
 
-<h4>Product details view</h4>
+<body>
+    <%- include('../partials/navigation.ejs') %>
 
-<%- include("../partials/close") %>
+    <main>
+        <a class="back-link" href="/products">Back to products</a>
+
+        <article class="product-detail">
+            <div class="product-detail__image">
+                <img src="<%=product.imageUrl%>"
+                    alt="<%=product.title%>">
+            </div>
+
+            <div class="product-detail__info">
+               
+                <h1 class="product-detail__title"><%=product.title%></h1>
+               
+                <p class="product-detail__price"><%=product.price%>$</p>
+               
+                <p class="product-detail__description">
+                   <%=product.description%>
+                </p>
+
+                <div class="product-detail__actions">
+                    <!-- TODO: value = product id (the server reads it from req.body.productId) -->
+                    <form action="/cart" method="POST">
+                        <input type="hidden" name="productId" value="<%=product.id%>">
+                        <button class="btn" type="submit">Add to cart</button>
+                    </form>
+                </div>
+            </div>
+        </article>
+    </main>
+<%- include('../partials/end.ejs') %>

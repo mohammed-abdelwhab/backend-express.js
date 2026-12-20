@@ -1,8 +1,59 @@
 <%- include('../partials/head.ejs') %>
-    </head>
-    <body>
-        <%- include('../partials/navigation.ejs') %>
-        <main>
-            <h1>Cart page</h1>
-        </main>
-        <%- include('../partials/end.ejs') %>
+    <link rel="stylesheet" href="/css/cart.css">
+    <link rel="stylesheet" href="/css/stepper.css">
+</head>
+
+<body>
+    <%- include('../partials/navigation.ejs') %>
+
+    <main>
+        <h1 class="page-title">Your cart</h1>
+
+        <% if(cart.length >0) { %>
+        <div class="cart">
+            <ul class="cart__list">
+                <% cart.forEach(item => { %>
+                        <li class="cart-item">
+                            <img class="cart-item__image"
+                                src="<%= item.imageUrl %>"
+                                alt="<%= item.title %>">
+                            <div class="cart-item__info">
+                                <h2 class="cart-item__title"><%= item.title %></h2>
+                                <p class="cart-item__price">$<%= Number(item.price).toFixed(2) %></p>
+                            </div>
+                            <div class="cart-item__stepper">
+                                <%- include('../partials/quantity-stepper', { productId: item.id, qty: item.quantity }) %>
+                            </div>
+                            <p class="cart-item__total">$<%= item.total.toFixed(2) %> </p>
+                        </li>
+                <% }) %>
+            </ul>
+            
+            <aside class="cart-summary">
+                <h2>Order summary</h2>
+                <dl class="cart-summary__rows">
+                    <!-- TODO: total number of items (sum of quantities) -->
+                    <div>
+                        <dt>Items</dt>
+                        <dd><%= cart.reduce((acc,curr)=> acc+curr.quantity ,0)%></dd>
+                    </div>
+                    <!-- TODO: sum of total price for every item -->
+                    <div class="cart-summary__total">
+                        <dt>Total</dt>
+                        <dd>$<%= cart.reduce((acc,curr)=>acc+curr.total ,0).toFixed(2) %></dd>
+                    </div>
+                </dl>
+                <!-- Disabled for now: placing orders comes in a later section -->
+                <button class="btn" type="button" disabled>Order now</button>
+            </aside>
+        </div>
+        <%} else{%>
+            <div class="empty-state">
+                <h1>Your cart is empty</h1>
+                <p>Add a product and it will show up here.</p>
+                <a class="btn" href="/products">Browse products</a>
+            </div>
+        <%}%>
+        
+    </main>
+<%- include('../partials/end.ejs') %>

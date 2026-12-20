@@ -1,16 +1,30 @@
 [
   {
-    "id": "238ea92a-c33b-4b91-bbe2-b11394b71a2c",
-    "title": "Ipad",
-    "price": "150.85",
-    "description": "first fancy product added to our store\r\n",
-    "imageUrl": "https://tradelinestores.com/cdn/shop/files/13-inch-ipad-air-wifi-128gb-blue-m4-front-and-back-view.jpg?v=1788953106"
+    "id": "e79103ac-2648-4c6c-8266-9c440c7c34aa",
+    "title": "ASUS TUF Gaming A16",
+    "price": 1163.68,
+    "description": "WHY To Choose ASUS TUF F16?\r\nBuilt for gamers, creators and power users who want high performance, better cooling and reliable durability.\r\n \r\nMaximum Cooling zero compromise\r\nDual Arc Flow Fans™ with 84 blades deliver powerful airflow with 5 heatpipes\r\nSelf-cleaning design & 0dB technology help keep things quieter.\r\n \r\nMore FPS with MUX Switch\r\nUp to 15% more performance for faster gaming and higher FPS.\r\niGPU Mode saves power for longer battery life.\r\n \r\nClear Sound. Clear Communication.\r\n2-Way AI Noise Cancellation reduces unwanted noise by up to 95%.\r\nEnjoy clearer gaming, calls, meetings, and streaming\r\n \r\nFast, responsive, and built to keep up.\r\nRGB keyboard with Aura Sync for customizable lighting effects.\r\nOverstroke technology gives you faster key response.",
+    "imageUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSIk81xtHibsioz-zbHp8JbPAj3ZYLuM-6mctpwmdqlnyJBCWLzZAP5UE7NBA5GriDYYinaK_DB9Ibs9R0YOb4ELcqyPMh1pFgO_6KJQdxYnbHqVMgldHOo&usqp=CAc"
   },
   {
-    "id": "11885e60-e866-41b8-8e22-a3150a261f9c",
-    "title": "Laptop",
-    "price": "1200",
-    "description": "a fancy laptop for every day tasks ",
-    "imageUrl": "https://png.pngtree.com/png-vector/20250522/ourmid/pngtree-modern-laptop-computer-with-screen-open-technology-digital-device-png-image_16345445.png"
+    "title": "MacBook Air M5 Sealed (2026)",
+    "price": 1348,
+    "description": "MacBook Air M5: take your work and ideas with you\r\n\r\nMove from lectures and research to coding, presentations and everyday work with a compact laptop that fits around your day. This new, sealed MacBook Air M5 (2026) pairs a 10-core CPU with 16GB unified memory for working across documents, browser tabs and compatible development tools.\r\n\r\nThe 13.6-inch Liquid Retina display brings clear detail to text and images with a 2560 × 1664 native resolution. Wide P3 color and True Tone support make it a useful workspace for reviewing visuals as well as reading and writing. A 512GB SSD provides storage for your applications, coursework and projects.",
+    "imageUrl": "https://store.rebuytech.com/cdn/shop/files/macbook-air-m5-13-6-inch-illustration-03-8313637208264.png?v=1796245393&width=3840",
+    "id": "82a3f564-9670-4dc5-be40-3d84692be6cc"
+  },
+  {
+    "title": "RGB Mechanical keyboard",
+    "price": 35,
+    "description": "Wired Gaming Keyboard K565E RUDRA Elite Edition, Full Rainbow key with high-precision machinery manufacture , Built-in Swappable Mechanical Keyboard and Dedicated Arrow Keys, for Use on PC, Laptop, Home, and Office - Blue Switch",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0TU0pi_65TPGeAW3j70AbMvpQ4guinsKHutpuANMVAg&s=10",
+    "id": "47cd9625-7003-4da3-b247-724e64441510"
+  },
+  {
+    "id": "31396b3c-546c-422d-8ff0-f541fb1a93fc",
+    "title": "iphone 17 pro-max",
+    "price": 1749.78,
+    "description": "display : 6.9 inch\r\nstorage: 512GB \r\nBack Camera: 48 MP + 48 MP + 48 MP\r\nBattery: 4832 mAh",
+    "imageUrl": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRhmeNOnCv5NIhgEz7ylVrfybt6PR0fEgAe6lk2RP8FKvIpEDOGkAasyVSLTZXKYJGeu8ajd7Psa0bUpeIv8aubjLcforZePKQn5nADEBj2gTtotPnaO1JdOiZtHQXBV8i5Vq3v2d6Ngg&usqp=CAc`"
   }
 ]

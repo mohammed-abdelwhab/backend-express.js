@@ -1,5 +1,3 @@
-const path = require("path");
-
 exports.getErrorView = (req, res) => {
   res
     .status(404)
